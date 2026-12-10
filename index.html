@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827"><title>EDUVERSE — Ta'lim platformasi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#" data-page="dashboard"><span class="brand-mark">E</span><span>EDU<span class="brand-light">VERSE</span><small>LEARNING ECOSYSTEM</small></span></a>
+  <div class="workspace"><div class="avatar">AR</div><div><b>Abdulhoshim</b><small>O‘quvchi kabineti</small></div><span class="online"></span></div>
+  <div class="nav-label">ASOSIY</div>
+  <nav class="nav">
+    <a class="nav-link active" data-page="dashboard"><i>⌂</i> Bosh sahifa</a>
+    <a class="nav-link" data-page="courses"><i>▤</i> Barcha kurslar <span class="nav-count">24</span></a>
+    <a class="nav-link" data-page="mycourses"><i>▣</i> Mening kurslarim</a>
+    <a class="nav-link" data-page="schedule"><i>◷</i> Dars jadvali</a>
+    <a class="nav-link" data-page="tests"><i>✓</i> Test va imtihonlar</a>
+    <a class="nav-link" data-page="certificates"><i>♧</i> Sertifikatlar</a>
+  </nav>
+  <div class="nav-label">SHAXSIY</div>
+  <nav class="nav">
+    <a class="nav-link" data-page="messages"><i>✉</i> Xabarlar <span class="unread">3</span></a>
+    <a class="nav-link" data-page="progress"><i>◫</i> Natijalarim</a>
+    <a class="nav-link" data-page="settings"><i>⚙</i> Sozlamalar</a>
+  </nav>
+  <div class="sidebar-promo"><div class="promo-icon">✦</div><b>Bilimingizni yangi bosqichga olib chiqing</b><p>Har kuni 30 daqiqa — katta natijalar sari.</p><button data-page="courses">Kurslarni ko‘rish <span>→</span></button></div>
+  <div class="sidebar-bottom"><div class="avatar small">AR</div><div><b>Abdulhoshim R.</b><small>Free student</small></div><button class="more">•••</button></div>
+</aside>
+<main class="main">
+<header class="topbar">
+  <button class="mobile-menu" id="menuBtn">☰</button>
+  <div class="crumb">Ta'lim platformasi <span>/</span> <b id="pageName">Bosh sahifa</b></div>
+  <div class="top-actions"><label class="search"><span>⌕</span><input id="globalSearch" placeholder="Kurs, dars yoki mavzu qidirish..."><kbd>⌘ K</kbd></label><button class="icon-btn" title="Bildirishnomalar" id="notifyBtn">♧<em></em></button><button class="top-avatar">AR</button></div>
+</header>
+<section id="content" class="content"></section>
+<footer><span>© 2026 EDUVERSE. Barcha huquqlar himoyalangan.</span><span>O‘rganish — bu sayohat. <b>✦</b></span></footer>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop" id="modal"><div class="modal" id="modalBody"></div></div>
+<script src="app.js"></script>
+</body></html>
